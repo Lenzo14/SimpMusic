@@ -244,6 +244,8 @@
 					"-ObjC",
 					"-lsqlite3",
 					"-lc++",
+					"-weak_framework",
+					AVRouting,
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.maxrave.simpmusic;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -282,6 +284,8 @@
 					"-ObjC",
 					"-lsqlite3",
 					"-lc++",
+					"-weak_framework",
+					AVRouting,
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.maxrave.simpmusic;
 				PRODUCT_NAME = "$(TARGET_NAME)";
