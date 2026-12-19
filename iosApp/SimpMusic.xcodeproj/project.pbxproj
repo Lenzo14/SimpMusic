@@ -246,6 +246,8 @@
 					"-lc++",
 					"-weak_framework",
 					AVRouting,
+					"-weak_framework",
+					Network,
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.maxrave.simpmusic;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -286,6 +288,8 @@
 					"-lc++",
 					"-weak_framework",
 					AVRouting,
+					"-weak_framework",
+					Network,
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.maxrave.simpmusic;
 				PRODUCT_NAME = "$(TARGET_NAME)";
